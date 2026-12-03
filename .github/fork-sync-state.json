@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-02T07:52:05.501428+00:00",
+  "checked_at": "2026-12-03T12:30:31.576160+00:00",
   "upstream": "spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed",
   "upstream_branch": "main",
-  "upstream_commit": "7d0cd6fa85a1e1d47caeabc4548099db4182c140",
+  "upstream_commit": "39bd17f4ad74cbdf6976a830fcc72c1db8b5598e",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
